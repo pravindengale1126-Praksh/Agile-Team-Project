@@ -1,2 +1,4 @@
 # Agile-Team-Project
-Mini project for Agile practical
+##Project Description
+this is mini project developed as part the Agile Processes practical.
+##Project Objective
